@@ -9,6 +9,18 @@
     "geom:bbox":"-88.16667,13.66667,-88.16667,13.66667",
     "geom:latitude":13.66667,
     "geom:longitude":-88.16667,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Sensembra",
+    "gn:country_code":"SV",
+    "gn:dem":254,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583161,
+    "gn:latitude":13.66667,
+    "gn:longitude":-88.16667,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Sensembra",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695061 (Sensembra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583161: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583161"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057765,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Sensembra",
     "wof:parent_id":1108695061,
     "wof:placetype":"locality",

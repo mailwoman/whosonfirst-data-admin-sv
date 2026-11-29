@@ -9,6 +9,18 @@
     "geom:bbox":"-88.85,13.71667,-88.85,13.71667",
     "geom:latitude":13.71667,
     "geom:longitude":-88.85,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Santo Domingo",
+    "gn:country_code":"SV",
+    "gn:dem":645,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583190,
+    "gn:latitude":13.71667,
+    "gn:longitude":-88.85,
+    "gn:modification_date":"2012-02-28",
+    "gn:name":"Santo Domingo",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695057 (Santo Domingo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583190: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583190"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057766,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Santo Domingo",
     "wof:parent_id":1108695057,
     "wof:placetype":"locality",

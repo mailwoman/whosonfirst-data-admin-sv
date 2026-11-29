@@ -9,6 +9,18 @@
     "geom:bbox":"-88.86667,13.56667,-88.86667,13.56667",
     "geom:latitude":13.56667,
     "geom:longitude":-88.86667,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"El Carmen",
+    "gn:country_code":"SV",
+    "gn:dem":791,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3586674,
+    "gn:latitude":13.56667,
+    "gn:longitude":-88.86667,
+    "gn:modification_date":"1993-12-19",
+    "gn:name":"El Carmen",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421191217 (Zacatecoluca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3586674: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3586674"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057823,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"El Carmen",
     "wof:parent_id":421191217,
     "wof:placetype":"locality",

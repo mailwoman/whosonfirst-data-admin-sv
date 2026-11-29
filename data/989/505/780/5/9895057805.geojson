@@ -9,6 +9,18 @@
     "geom:bbox":"-89.43333,14.18333,-89.43333,14.18333",
     "geom:latitude":14.18333,
     "geom:longitude":-89.43333,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Masahuat",
+    "gn:country_code":"SV",
+    "gn:dem":358,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3584424,
+    "gn:latitude":14.18333,
+    "gn:longitude":-89.43333,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Masahuat",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694843 (Masahuat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3584424: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3584424"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057805,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Masahuat",
     "wof:parent_id":1108694843,
     "wof:placetype":"locality",

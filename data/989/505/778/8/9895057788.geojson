@@ -9,6 +9,18 @@
     "geom:bbox":"-88.78333,13.68333,-88.78333,13.68333",
     "geom:latitude":13.68333,
     "geom:longitude":-88.78333,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"San Esteban Catarina",
+    "gn:country_code":"SV",
+    "gn:dem":778,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583771,
+    "gn:latitude":13.68333,
+    "gn:longitude":-88.78333,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"San Esteban Catarina",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694935 (San Esteban Catarina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583771: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583771"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057788,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"San Esteban Catarina",
     "wof:parent_id":1108694935,
     "wof:placetype":"locality",

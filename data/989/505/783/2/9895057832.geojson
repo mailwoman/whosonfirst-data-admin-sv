@@ -9,6 +9,18 @@
     "geom:bbox":"-88.75,14.08333,-88.75,14.08333",
     "geom:latitude":14.08333,
     "geom:longitude":-88.75,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Arcatao",
+    "gn:country_code":"SV",
+    "gn:dem":537,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3587336,
+    "gn:latitude":14.08333,
+    "gn:longitude":-88.75,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Arcatao",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694717 (Arcatao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3587336: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3587336"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057832,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Arcatao",
     "wof:parent_id":1108694717,
     "wof:placetype":"locality",

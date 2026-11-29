@@ -9,6 +9,18 @@
     "geom:bbox":"-88.86667,13.65,-88.86667,13.65",
     "geom:latitude":13.65,
     "geom:longitude":-88.86667,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Verapaz",
+    "gn:country_code":"SV",
+    "gn:dem":606,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3582840,
+    "gn:latitude":13.65,
+    "gn:longitude":-88.86667,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Verapaz",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695093 (Verapaz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3582840: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3582840"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057754,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Verapaz",
     "wof:parent_id":1108695093,
     "wof:placetype":"locality",

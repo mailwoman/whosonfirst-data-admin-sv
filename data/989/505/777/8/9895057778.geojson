@@ -9,6 +9,18 @@
     "geom:bbox":"-89.09083,13.50278,-89.09083,13.50278",
     "geom:latitude":13.50278,
     "geom:longitude":-89.09083,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"San Juan Talpa",
+    "gn:country_code":"SV",
+    "gn:dem":203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583528,
+    "gn:latitude":13.50278,
+    "gn:longitude":-89.09083,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"San Juan Talpa",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694969 (San Juan Talpa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583528: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583528"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057778,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"San Juan Talpa",
     "wof:parent_id":1108694969,
     "wof:placetype":"locality",
