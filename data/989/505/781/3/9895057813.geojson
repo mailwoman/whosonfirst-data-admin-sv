@@ -9,6 +9,18 @@
     "geom:bbox":"-89.43972,13.67333,-89.43972,13.67333",
     "geom:latitude":13.67333,
     "geom:longitude":-89.43972,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Jayaque",
+    "gn:country_code":"SV",
+    "gn:dem":1002,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3585455,
+    "gn:latitude":13.67333,
+    "gn:longitude":-89.43972,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Jayaque",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694813 (Jayaque), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3585455: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3585455"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057813,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Jayaque",
     "wof:parent_id":1108694813,
     "wof:placetype":"locality",

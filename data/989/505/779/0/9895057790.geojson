@@ -9,6 +9,18 @@
     "geom:bbox":"-88.81667,13.65,-88.81667,13.65",
     "geom:latitude":13.65,
     "geom:longitude":-88.81667,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"San Cayetano Istepeque",
+    "gn:country_code":"SV",
+    "gn:dem":522,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583804,
+    "gn:latitude":13.65,
+    "gn:longitude":-88.81667,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"San Cayetano Istepeque",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694929 (San Cayetano Istepeque), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583804: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583804"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057790,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"San Cayetano Istepeque",
     "wof:parent_id":1108694929,
     "wof:placetype":"locality",

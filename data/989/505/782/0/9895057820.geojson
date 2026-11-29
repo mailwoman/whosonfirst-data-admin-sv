@@ -9,6 +9,18 @@
     "geom:bbox":"-89.53333,13.85,-89.53333,13.85",
     "geom:latitude":13.85,
     "geom:longitude":-89.53333,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"El Porvenir",
+    "gn:country_code":"SV",
+    "gn:dem":741,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3586081,
+    "gn:latitude":13.85,
+    "gn:longitude":-89.53333,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"El Porvenir",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694775 (El Congo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3586081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3586081"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057820,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"El Porvenir",
     "wof:parent_id":1108694775,
     "wof:placetype":"locality",

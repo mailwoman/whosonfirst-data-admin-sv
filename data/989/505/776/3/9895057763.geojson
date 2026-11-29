@@ -9,6 +9,18 @@
     "geom:bbox":"-89.42028,13.59833,-89.42028,13.59833",
     "geom:latitude":13.59833,
     "geom:longitude":-89.42028,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Tamanique",
+    "gn:country_code":"SV",
+    "gn:dem":604,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583041,
+    "gn:latitude":13.59833,
+    "gn:longitude":-89.42028,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Tamanique",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695071 (Tamanique), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583041: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583041"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057763,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Tamanique",
     "wof:parent_id":1108695071,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"-88.93333,13.6,-88.93333,13.6",
     "geom:latitude":13.6,
     "geom:longitude":-88.93333,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"San Pedro Nonualco",
+    "gn:country_code":"SV",
+    "gn:dem":629,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583404,
+    "gn:latitude":13.6,
+    "gn:longitude":-88.93333,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"San Pedro Nonualco",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694999 (San Pedro Nonualco), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583404: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583404"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057775,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"San Pedro Nonualco",
     "wof:parent_id":1108694999,
     "wof:placetype":"locality",

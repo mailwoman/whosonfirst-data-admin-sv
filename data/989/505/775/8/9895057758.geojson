@@ -9,6 +9,18 @@
     "geom:bbox":"-89.51833,13.58528,-89.51833,13.58528",
     "geom:latitude":13.58528,
     "geom:longitude":-89.51833,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Teotepeque",
+    "gn:country_code":"SV",
+    "gn:dem":581,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3582980,
+    "gn:latitude":13.58528,
+    "gn:longitude":-89.51833,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Teotepeque",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421191215 (Teotepeque), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3582980: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3582980"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057758,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Teotepeque",
     "wof:parent_id":421191215,
     "wof:placetype":"locality",

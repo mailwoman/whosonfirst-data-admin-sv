@@ -9,6 +9,18 @@
     "geom:bbox":"-88.9,13.63333,-88.9,13.63333",
     "geom:latitude":13.63333,
     "geom:longitude":-88.9,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Mercedes La Ceiba",
+    "gn:country_code":"SV",
+    "gn:dem":625,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3584392,
+    "gn:latitude":13.63333,
+    "gn:longitude":-88.9,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Mercedes La Ceiba",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695035 (Santa Maria Ostuma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3584392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3584392"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057804,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Mercedes La Ceiba",
     "wof:parent_id":1108695035,
     "wof:placetype":"locality",

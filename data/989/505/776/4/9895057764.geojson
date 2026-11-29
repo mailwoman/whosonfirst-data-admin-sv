@@ -9,6 +9,18 @@
     "geom:bbox":"-89.40917,13.66694,-89.40917,13.66694",
     "geom:latitude":13.66694,
     "geom:longitude":-89.40917,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Talnique",
+    "gn:country_code":"SV",
+    "gn:dem":972,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583050,
+    "gn:latitude":13.66694,
+    "gn:longitude":-89.40917,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Talnique",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695067 (Talnique), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583050: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583050"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057764,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Talnique",
     "wof:parent_id":1108695067,
     "wof:placetype":"locality",

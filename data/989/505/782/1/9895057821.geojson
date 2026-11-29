@@ -9,6 +9,18 @@
     "geom:bbox":"-89.06667,14.1,-89.06667,14.1",
     "geom:latitude":14.1,
     "geom:longitude":-89.06667,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"El Paraiso",
+    "gn:country_code":"SV",
+    "gn:dem":255,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3586170,
+    "gn:latitude":14.1,
+    "gn:longitude":-89.06667,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"El Para\u00edso",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694783 (El Paraiso), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3586170: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3586170"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057821,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"El Para\u00edso",
     "wof:parent_id":1108694783,
     "wof:placetype":"locality",

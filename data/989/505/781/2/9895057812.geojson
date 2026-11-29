@@ -9,6 +9,18 @@
     "geom:bbox":"-88.05,13.9,-88.05,13.9",
     "geom:latitude":13.9,
     "geom:longitude":-88.05,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Joateca",
+    "gn:country_code":"SV",
+    "gn:dem":856,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3585435,
+    "gn:latitude":13.9,
+    "gn:longitude":-88.05,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Joateca",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694819 (Joateca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3585435: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3585435"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057812,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Joateca",
     "wof:parent_id":1108694819,
     "wof:placetype":"locality",

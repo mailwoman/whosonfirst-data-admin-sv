@@ -9,6 +9,18 @@
     "geom:bbox":"-89.08028,13.56028,-89.08028,13.56028",
     "geom:latitude":13.56028,
     "geom:longitude":-89.08028,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Tapalhuaca",
+    "gn:country_code":"SV",
+    "gn:dem":387,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583033,
+    "gn:latitude":13.56028,
+    "gn:longitude":-89.08028,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Tapalhuaca",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695073 (Tapalhuaca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583033: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583033"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057762,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Tapalhuaca",
     "wof:parent_id":1108695073,
     "wof:placetype":"locality",

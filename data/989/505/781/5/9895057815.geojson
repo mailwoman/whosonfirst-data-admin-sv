@@ -9,6 +9,18 @@
     "geom:bbox":"-88.65,13.86667,-88.65,13.86667",
     "geom:latitude":13.86667,
     "geom:longitude":-88.65,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Guacotecti",
+    "gn:country_code":"SV",
+    "gn:dem":626,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3585696,
+    "gn:latitude":13.86667,
+    "gn:longitude":-88.65,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Guacotecti",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694797 (Guacotecti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3585696: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3585696"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057815,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Guacotecti",
     "wof:parent_id":1108694797,
     "wof:placetype":"locality",

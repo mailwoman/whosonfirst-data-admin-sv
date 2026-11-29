@@ -9,6 +9,18 @@
     "geom:bbox":"-88.4,13.8,-88.4,13.8",
     "geom:latitude":13.8,
     "geom:longitude":-88.4,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"San Gerardo",
+    "gn:country_code":"SV",
+    "gn:dem":358,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3583711,
+    "gn:latitude":13.8,
+    "gn:longitude":-88.4,
+    "gn:modification_date":"2012-02-02",
+    "gn:name":"San Gerardo",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694949 (San Gerardo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3583711: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3583711"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057783,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"San Gerardo",
     "wof:parent_id":1108694949,
     "wof:placetype":"locality",

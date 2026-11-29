@@ -9,6 +9,18 @@
     "geom:bbox":"-88.08333,13.73333,-88.08333,13.73333",
     "geom:latitude":13.73333,
     "geom:longitude":-88.08333,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Lolotiquillo",
+    "gn:country_code":"SV",
+    "gn:dem":410,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3584712,
+    "gn:latitude":13.73333,
+    "gn:longitude":-88.08333,
+    "gn:modification_date":"2012-01-18",
+    "gn:name":"Lolotiquillo",
+    "gn:timezone":"America/El_Salvador",
     "iso:country":"SV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108694841 (Lolotiquillo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3584712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3584712"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057806,
-    "wof:lastmodified":1795735100,
+    "wof:lastmodified":1795933160,
     "wof:name":"Lolotiquillo",
     "wof:parent_id":1108694841,
     "wof:placetype":"locality",
