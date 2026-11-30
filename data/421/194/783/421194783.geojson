@@ -13,6 +13,12 @@
     "lbl:bbox":"-89.17139,13.71472,-89.13139,13.75472",
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=421203733 name=Soyapango: \"Soyapango is its own municipality and the gazetteer holds a Soyapango county (421203733) carrying the same Wikidata id Q956031 as this locality.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
@@ -134,10 +140,10 @@
     "src:geom":"quattroshapes",
     "src:population":"quattroshapes",
     "wof:belongsto":[
-        102191575,
         85632545,
         85677163,
-        421183081
+        102191575,
+        421203733
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -154,15 +160,15 @@
         {
             "continent_id":102191575,
             "country_id":85632545,
-            "county_id":421183081,
+            "county_id":421203733,
             "locality_id":421194783,
             "region_id":85677163
         }
     ],
     "wof:id":421194783,
-    "wof:lastmodified":1690867020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soyapango",
-    "wof:parent_id":421183081,
+    "wof:parent_id":421203733,
     "wof:placetype":"locality",
     "wof:population":329708,
     "wof:population_rank":10,
